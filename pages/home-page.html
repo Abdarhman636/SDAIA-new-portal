@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+
+    <link rel="stylesheet" href="home-page.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+  </head>
+  <body>
+    <div class="hero-section">
+      <section class="header">
+        <section class="bottom-header">
+          <div class="header-actions">
+            <div>
+              <span>Abdulrahman Alsayed</span>
+              <img src="../assets/photos/menu.svg" alt="" />
+            </div>
+            <div>
+              <span>English</span>
+              <img src="../assets/photos/translation2.svg" alt="" />
+            </div>
+          </div>
+
+          <div class="right-side">
+            <div class="menu">
+              <ul>
+                <li>الإدارات</li>
+                <li>لوحات المعلومات</li>
+                <li id="active">الرئيسية</li>
+              </ul>
+            </div>
+            <img src="../assets/photos/newLogo.png" alt="" />
+          </div>
+        </section>
+      </section>
+
+      <section class="service-hub">
+        <div class="service-hub-header">
+          <h3>مرحبا ، أحمد بن راشد</h3>
+          <p>ملخص العمل</p>
+        </div>
+
+        <div class="services">
+          <div class="single-service">
+            <canvas id="myChart2" style="max-width: 240px"></canvas>
+            <div class="single-service-text">
+              <!-- <img src="../assets/photos/risks.svg" alt="" /> -->
+              <h1>قائمة الثغرات الأمنية</h1>
+              <h2>17</h2>
+            </div>
+          </div>
+
+          <div class="single-service">
+            <canvas id="myChart3" style="max-width: 240px"></canvas>
+            <div class="single-service-text">
+              <!-- <img src="../assets/photos/risks.svg" alt="" /> -->
+              <h1>حالة تقييم عدم الإلتزام</h1>
+              <h2>17</h2>
+            </div>
+          </div>
+          <div class="single-service">
+            <canvas id="myChart" style="max-width: 240px"></canvas>
+            <div class="single-service-text">
+              <!-- <img src="../assets/photos/risks.svg" alt="" /> -->
+              <h1>حالة المخاطر النشطة</h1>
+              <h2>17</h2>
+            </div>
+          </div>
+          <div class="single-service">
+            <canvas id="doughnutChart" style="max-width: 240px"></canvas>
+            <div class="single-service-text">
+              <!-- <img src="../assets/photos/risks.svg" alt="" /> -->
+              <h1>ملاحظات حوكمة الصلاحيات والوصول</h1>
+              <h2>17</h2>
+            </div>
+          </div>
+          <div class="single-service">
+            <canvas id="doughnutChart2" style="max-width: 240px"></canvas>
+            <div class="single-service-text">
+              <!-- <img src="../assets/photos/risks.svg" alt="" /> -->
+              <h1>بلاغات الحوادث السيبرانية</h1>
+              <h2>17</h2>
+            </div>
+          </div>
+          <div class="single-service">
+            <div class="chart-container" style="max-width: 240px">
+              <canvas id="doughnutChart3"></canvas>
+            </div>
+            <div class="single-service-text">
+              <!-- <img src="../assets/photos/risks.svg" alt="" /> -->
+              <h1>قائمة  ثغرات اختبارات الإختراق</h1>
+              <h2>17</h2>
+            </div>
+          </div>
+          <div class="single-service">
+            <div class="chart-container" style="max-width: 240px">
+              <canvas id="doughnutChart4"></canvas>
+            </div>
+            <div class="single-service-text">
+              <!-- <img src="../assets/photos/risks.svg" alt="" /> -->
+              <h1> ملاحظات حماية  البيانات والخصوصية</h1>
+              <h2>17</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="service-search">
+      <input type="text" placeholder="إبحث عن لوحة معلومات أو إدارة" />
+    </section>
+
+    <section class="services-content">
+      <div class="services-title">
+        <span>عرض الكل</span>
+        <h3>الإدارات والخدمات</h3>
+      </div>
+
+      <div class="services-boxes">
+        <div class="service-box">
+          <div class="right-s">
+            <a href=""
+              ><img src="../assets/photos/external-link.svg" alt=""
+            /></a>
+            <a href="" id="text">الحوادث الأمنية</a>
+          </div>
+          <div class="left-s">
+            <img src="../assets/photos/service-box-img.svg" alt="" />
+            <h4>إدارة التحكم والاستجابة</h4>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="right-s">
+            <a href=""
+              ><img src="../assets/photos/external-link.svg" alt=""
+            /></a>
+            <a href="" id="text">الحوادث الأمنية</a>
+          </div>
+          <div class="left-s">
+            <img src="../assets/photos/service-box-img.svg" alt="" />
+            <h4>إدارة التحكم والاستجابة</h4>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="right-s">
+            <a href=""
+              ><img src="../assets/photos/external-link.svg" alt=""
+            /></a>
+            <a href="" id="text">الحوادث الأمنية</a>
+          </div>
+          <div class="left-s">
+            <img src="../assets/photos/service-box-img.svg" alt="" />
+            <h4>إدارة التحكم والاستجابة</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-content">
+      <div class="services-title">
+        <span>عرض الكل</span>
+        <h3>لوحات المعلومات و التقارير</h3>
+      </div>
+
+      <div class="services-boxes">
+        <div class="service-box">
+          <div class="right-s">
+            <a href=""
+              ><img src="../assets/photos/external-link.svg" alt=""
+            /></a>
+            <a href="" id="text">الحوادث الأمنية</a>
+          </div>
+          <div class="left-s">
+            <img src="../assets/photos/service-box-img.svg" alt="" />
+            <h4>إدارة التحكم والاستجابة</h4>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="right-s">
+            <a href=""
+              ><img src="../assets/photos/external-link.svg" alt=""
+            /></a>
+            <a href="" id="text">الحوادث الأمنية</a>
+          </div>
+          <div class="left-s">
+            <img src="../assets/photos/service-box-img.svg" alt="" />
+            <h4>إدارة التحكم والاستجابة</h4>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="right-s">
+            <a href=""
+              ><img src="../assets/photos/external-link.svg" alt=""
+            /></a>
+            <a href="" id="text">الحوادث الأمنية</a>
+          </div>
+          <div class="left-s">
+            <img src="../assets/photos/service-box-img.svg" alt="" />
+            <h4>إدارة التحكم والاستجابة</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 سدايا</p>
+    </footer>
+  </body>
+
+  <script src="/pages/home-page.js"></script>
+</html>

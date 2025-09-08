@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--Background-background-white, #fff);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+}
+
+.top-header {
+  display: flex;
+  height: 40px;
+  width: 100%;
+  padding: 32px;
+  justify-content: space-between;
+  background: var(--Primary-Purple, #625d9c);
+  align-items: center;
+}
+
+.side {
+  display: flex;
+  gap: 20px;
+  color: var(--Background-background-white, #fff);
+}
+
+.side div {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.bottom-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px 32px;
+}
+
+.bottom-header ul {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-actions div {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.bottom-header .right-side {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  flex: 1 0 0;
+}
+
+.slider {
+  display: flex;
+  height: 411px;
+  background-image: url(../assets/photos/slider.png);
+  width: 100%;
+  padding: 40px, 80px;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 32px;
+  align-self: stretch;
+}
+
+.suggested-services {
+  background: rgba(28, 53, 94, 0.05);
+  width: 100%;
+}
+
+.title-header {
+  padding: 32px;
+  padding-bottom: 0;
+  text-align: right;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  align-self: stretch;
+}
+
+.title-btn {
+  display: flex;
+  height: 40px;
+  min-height: 40px;
+  max-height: 40px;
+  padding: 0 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 4px;
+  border: 1px solid #625d9c;
+}
+
+.services-cards {
+  display: flex;
+  padding: 32px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-self: stretch;
+}
+
+.card {
+  display: flex;
+  text-align: right;
+  padding: 16px;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 24px;
+  flex: 1;
+  min-width: 200px;
+  border-radius: 16px;
+  border: 1px solid #d2d6db;
+  background: #fff;
+}
+
+.buttons {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.buttons a {
+  display: flex;
+  height: 24px;
+  padding: 0 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  color: #101820;
+  text-align: center;
+  font-family: "Helvetica Neue W23 for SKY";
+  font-size: 12px;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--Global-spacing-xl, 16px);
+  align-self: stretch;
+}
+
+.card-actions a#main-action {
+  display: flex;
+  height: 40px;
+  min-height: 40px;
+  max-height: 40px;
+  padding: var(--Global-spacing-none, 0) var(--Button-buttons-lg-padding, 16px);
+  justify-content: center;
+  align-items: center;
+  gap: var(--Button-buttons-lg-gap, 4px);
+  display: flex;
+  height: 40px;
+  min-height: 40px;
+  max-height: 40px;
+  padding: var(--Global-spacing-none, 0) var(--Button-buttons-lg-padding, 16px);
+  justify-content: center;
+  align-items: center;
+  gap: var(--Button-buttons-lg-gap, 4px);
+}
+
+.card-actions a#main-action {
+  display: flex;
+  height: 40px;
+  min-height: 40px;
+  max-height: 40px;
+  padding: 0 16px;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  border-radius: 4px;
+  background: #625d9c;
+}
+
+.services-boxs {
+  padding: 32px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 17px;
+}
+
+.single-service {
+  display: flex;
+  width: 180px;
+  max-width: 180px;
+  padding: 16px;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  border-radius: 16px;
+  border: 1px solid #d2d6db;
+  background: #fff;
+}
+
+footer {
+  height: 300px;
+  width: 100%;
+  background: linear-gradient(
+    96deg,
+    #625d9c -5.91%,
+    #00ae8d 20.75%,
+    #625d9c 47.42%,
+    #00ae8d 74.08%,
+    #625d9c 100.75%
+  );
+  backdrop-filter: blur(50px);
+}
